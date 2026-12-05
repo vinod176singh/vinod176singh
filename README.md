@@ -1,8 +1,8 @@
-# Hi, I'm Vinod Kumar Singh 👋
+# Hi, I'm Vinod Kumar Singh
 
 ### Data Engineering | Cloud Data Platforms | Data Quality | Applied AI
 
-📍 Austin, Texas, USA
+Austin, Texas, USA
 
 ## About Me
 
