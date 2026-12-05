@@ -24,14 +24,18 @@ My focus is on designing scalable, reliable and secure data solutions while expl
 
 ## Explore My Repositories
 
-- [Snowflake](https://github.com/vinod176singh/snowflake)
-- [Databricks](https://github.com/vinod176singh/databricks)
-- [Python](https://github.com/vinod176singh/python)
-- [SQL](https://github.com/vinod176singh/sql)
-- [PySpark](https://github.com/vinod176singh/pyspark)
-- [dbt](https://github.com/vinod176singh/dbt)
-- [Database](https://github.com/vinod176singh/database)
-- [Data Quality Inspector](https://github.com/vinod176singh/data-quality-inspector)
+| Project | Development status |
+|---|---|
+| [Data Quality Inspector](https://github.com/vinod176singh/data-quality-inspector) | Initial Python/SQLite demonstration |
+| [AI Data Engineering Assistant](https://github.com/vinod176singh/ai-data-engineering-assistant) | Planned |
+| [Snowflake ELT Framework](https://github.com/vinod176singh/snowflake-elt-framework) | Reference notes; framework planned |
+| [Databricks Lakehouse](https://github.com/vinod176singh/databricks-lakehouse) | Technical reference materials |
+| [Cloud Data Architecture](https://github.com/vinod176singh/cloud-data-architecture) | Planned |
+| [Python Data Engineering](https://github.com/vinod176singh/python-data-engineering) | Notebook collection |
+| [Advanced SQL Engineering](https://github.com/vinod176singh/advanced-sql-engineering) | SQL reference materials |
+| [dbt Analytics Engineering](https://github.com/vinod176singh/dbt-analytics-engineering) | Existing dbt project; review pending |
+| [PySpark Data Pipelines](https://github.com/vinod176singh/pyspark-data-pipelines) | Initial reference example |
+| [Database Engineering](https://github.com/vinod176singh/database-engineering) | Database reference materials |
 
 ## Current Areas of Focus
 
