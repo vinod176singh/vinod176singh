@@ -31,7 +31,7 @@ My focus is on designing scalable, reliable and secure data solutions while expl
 - [PySpark](https://github.com/vinod176singh/pyspark)
 - [dbt](https://github.com/vinod176singh/dbt)
 - [Database](https://github.com/vinod176singh/database)
-- [Data Quality Inspector](https://github.com/vinod176singh/dq_inspector)
+- [Data Quality Inspector](https://github.com/vinod176singh/data-quality-inspector)
 
 ## Current Areas of Focus
 
