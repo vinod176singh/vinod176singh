@@ -1,53 +1,45 @@
-# Hi, I'm Vinod Kumar Singh
+# Vinod Kumar Singh
 
-### Data Engineering | Cloud Data Platforms | Data Quality | Applied AI
+**Senior Data Engineering | Cloud Data Platforms | Data Quality | Applied AI**
 
-Austin, Texas, USA
+Austin, Texas, USA · Data engineering since 2017
 
-## About Me
+I design scalable, reliable data solutions across enterprise warehouses, distributed processing and modern cloud platforms. My engineering portfolio focuses on practical architecture, data reliability, automation and maintainable implementations.
 
-I am an experienced Data Engineering professional with a background spanning traditional relational databases, enterprise data warehousing, distributed data processing and modern cloud data platforms.
+## Featured engineering portfolio
 
-My focus is on designing scalable, reliable and secure data solutions while exploring how artificial intelligence can improve engineering productivity, automation and data quality.
+| Project | Engineering focus | Status |
+|---|---|---|
+| [Data Quality Inspector](https://github.com/vinod176singh/data-quality-inspector) | Metadata-driven validation, Python, DuckDB, dbt | Active development; ingestion and standalone validation demos implemented |
+| [Databricks Lakehouse](https://github.com/vinod176singh/databricks-lakehouse) | Spark, Delta Lake, medallion architecture | Technical reference |
+| [Snowflake ELT Framework](https://github.com/vinod176singh/snowflake-elt-framework) | Incremental ELT, warehouse engineering | Reference; framework planned |
+| [AI Data Engineering Assistant](https://github.com/vinod176singh/ai-data-engineering-assistant) | LLMs, RAG, agent-assisted engineering | Planned |
+| [dbt Analytics Engineering](https://github.com/vinod176singh/dbt-analytics-engineering) | SQL modeling, testing and lineage | Existing project; validation pending |
+| [Cloud Data Architecture](https://github.com/vinod176singh/cloud-data-architecture) | AWS, Azure, security and governance | Architecture roadmap |
 
-## Technical Expertise
+## Core engineering repositories
+
+| Repository | Focus |
+|---|---|
+| [Python Data Engineering](https://github.com/vinod176singh/python-data-engineering) | Python ingestion and processing patterns |
+| [Advanced SQL Engineering](https://github.com/vinod176singh/advanced-sql-engineering) | Analytical SQL and optimization |
+| [PySpark Data Pipelines](https://github.com/vinod176singh/pyspark-data-pipelines) | Distributed transformations |
+| [Database Engineering](https://github.com/vinod176singh/database-engineering) | Relational design, integrity and performance |
+
+## Technical expertise
 
 | Domain | Technologies |
 |---|---|
 | Programming | Python, SQL, PySpark |
-| Cloud Platforms | AWS, Microsoft Azure |
-| Data Platforms | Snowflake, Databricks, Amazon Redshift |
-| Big Data | Apache Spark, Hadoop |
-| Data Engineering | ETL, ELT, dbt, Data Modeling |
-| Data Reliability | Data Quality, Validation, Governance |
-| Applied AI | LLMs, RAG, AI Agents, Engineering Automation |
+| Cloud | AWS, Microsoft Azure |
+| Data platforms | Snowflake, Databricks, Amazon Redshift |
+| Distributed processing | Apache Spark, Hadoop |
+| Engineering | ETL, ELT, dbt, data modeling |
+| Reliability | Data quality, validation, governance |
+| Applied AI | LLMs, RAG, AI agents, engineering automation |
 
-## Explore My Repositories
+## Engineering approach
 
-| Project | Development status |
-|---|---|
-| [Data Quality Inspector](https://github.com/vinod176singh/data-quality-inspector) | Initial Python/SQLite demonstration |
-| [AI Data Engineering Assistant](https://github.com/vinod176singh/ai-data-engineering-assistant) | Planned |
-| [Snowflake ELT Framework](https://github.com/vinod176singh/snowflake-elt-framework) | Reference notes; framework planned |
-| [Databricks Lakehouse](https://github.com/vinod176singh/databricks-lakehouse) | Technical reference materials |
-| [Cloud Data Architecture](https://github.com/vinod176singh/cloud-data-architecture) | Planned |
-| [Python Data Engineering](https://github.com/vinod176singh/python-data-engineering) | Notebook collection |
-| [Advanced SQL Engineering](https://github.com/vinod176singh/advanced-sql-engineering) | SQL reference materials |
-| [dbt Analytics Engineering](https://github.com/vinod176singh/dbt-analytics-engineering) | Existing dbt project; review pending |
-| [PySpark Data Pipelines](https://github.com/vinod176singh/pyspark-data-pipelines) | Initial reference example |
-| [Database Engineering](https://github.com/vinod176singh/database-engineering) | Database reference materials |
+Design for reliability. Make data trustworthy. Automate repetitive work. Evaluate trade-offs in scalability, security and cost.
 
-## Current Areas of Focus
-
-- Modern cloud data architectures
-- Metadata-driven data quality frameworks
-- Scalable data pipelines
-- AI-assisted data engineering
-- Data security and governance
-- Intelligent engineering automation
-
-## Engineering Philosophy
-
-Build scalable. Design for reliability. Automate repetitive work. Make data trustworthy.
-
-Always learning, building and exploring the next evolution of data engineering.
+The repositories distinguish working implementations, technical references and proposed designs. Demonstrations use synthetic or public data; planned features are not represented as deployed systems.
